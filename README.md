@@ -13,7 +13,7 @@ Proyecto integrador de Análisis y Diseño de Sistemas (AYDS-I). Esta solución 
 ## 3. Equipo de Trabajo y Roles Laborales
 | Integrante | Rol Laboral | Responsabilidades Principales |
 | :--- | :--- | :--- |
-| Edwin Lopez | Analista de Sistemas y Requisitos | Alcance, requisitos (RF/RNF), reglas de negocio y trazabilidad. |
+| EDWIN López | Analista de Sistemas y Requisitos | Alcance, requisitos (RF/RNF), reglas de negocio y trazabilidad. |
 | Edwin Lopez| Arquitecto de Software y Modelador UML | Diagramas de clases, paquetes, componentes y despliegue. |
 | Karla Lobato| Analista de Procesos e Interacciones | Casos de uso, actividad, secuencia, comunicación y estados. |
 | Karla Lobato| Diseñador de Datos y Persistencia | Modelo lógico, diccionario de datos, normalización y script SQL. |
