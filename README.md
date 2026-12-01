@@ -15,8 +15,8 @@ Proyecto integrador de Análisis y Diseño de Sistemas (AYDS-I). Esta solución 
 | :--- | :--- | :--- |
 | EDWIN López | Analista de Sistemas y Requisitos | Alcance, requisitos (RF/RNF), reglas de negocio y trazabilidad. |
 | Edwin Lopez| Arquitecto de Software y Modelador UML | Diagramas de clases, paquetes, componentes y despliegue. |
-| Karla Lobato| Analista de Procesos e Interacciones | Casos de uso, actividad, secuencia, comunicación y estados. |
-| Karla Lobato| Diseñador de Datos y Persistencia | Modelo lógico, diccionario de datos, normalización y script SQL. |
+| KARLA Lobato| Analista de Procesos e Interacciones | Casos de uso, actividad, secuencia, comunicación y estados. |
+| KARLA Lobato| Diseñador de Datos y Persistencia | Modelo lógico, diccionario de datos, normalización y script SQL. |
 | Angie Valencia | Scrum Master y Coordinador | Product Backlog, Sprint Backlogs, seguimiento y retrospectiva. |
 | Angie Valencia | Responsable de Calidad, Integración y Documentación | Gestión de GitHub, control de calidad, trazabilidad y norma APA 7.|
 
